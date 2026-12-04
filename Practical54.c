@@ -21,7 +21,7 @@ Row 1: 6
 Row 2: 15
 */
 
-/*#include <stdio.h>
+#include <stdio.h>
 
 int main() {
     int r, c;
@@ -46,4 +46,4 @@ int main() {
     }
 
     return 0;
-}*/
+}
