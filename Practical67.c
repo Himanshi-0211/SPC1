@@ -29,7 +29,7 @@ Sample Output 2
 
 40*/
 
-/*#include <stdio.h>
+#include <stdio.h>
 #include <limits.h>
 
 int main(void) {
@@ -60,4 +60,4 @@ int main(void) {
     }
 
     return 0;
-}*/
+}
