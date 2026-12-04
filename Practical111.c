@@ -30,7 +30,7 @@ Sample output
 Explanation
 
 Primary diagonal: 1 + 5 + 9 = 15. Secondary diagonal: 3 + 5 + 7 = 15.*/
-/*#include <stdio.h>
+#include <stdio.h>
 
 int main() {
     int n;
@@ -57,4 +57,4 @@ int main() {
     printf("%d\n", secondary_sum);
 
     return 0;
-}*/
+}
