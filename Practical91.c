@@ -15,7 +15,7 @@ Sample Input
 Sample Output
 
 31*/
-/*#include <stdio.h>
+#include <stdio.h>
 
 int main() {
     int month;
@@ -44,4 +44,4 @@ int main() {
     }
 
     return 0;
-}*/
+}
