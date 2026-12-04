@@ -24,7 +24,7 @@ Sample Output
 2 5 8 
 3 6 9*/
 
-/*#include <stdio.h>
+#include <stdio.h>
 
 int main(void) {
     int m, n;
@@ -50,4 +50,4 @@ int main(void) {
     }
 
     return 0;
-}*/
+}
