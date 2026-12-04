@@ -30,7 +30,7 @@ Explanation
 
 Row 1 holds 1. Row 2 holds the next two numbers, 2 and 3; it is an even row, so it is printed in decreasing order as 3 2. Row 3 holds 4, 5, 6 and is printed as it is. Row 4 holds 7, 8, 9, 10; it is an even row, so it is printed as 10 9 8 7.
   */
-/*#include <stdio.h>
+#include <stdio.h>
 
 int main() {
     int n;
@@ -61,4 +61,4 @@ int main() {
     }
 
     return 0;
-}*/
+}
