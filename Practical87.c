@@ -14,7 +14,7 @@ Sample Output
 
 no
 */
-/*#include <stdio.h>
+#include <stdio.h>
 
 int main() {
     long long n;
@@ -28,4 +28,4 @@ int main() {
     }
 
     return 0;
-}*/
+}
