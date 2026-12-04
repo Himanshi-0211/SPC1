@@ -28,7 +28,7 @@ Sample Output 2
 3 2 1
 */
 
-/*#include <stdio.h>
+#include <stdio.h>
 int main()
 {
 int N;
@@ -38,4 +38,4 @@ int N;
         N--;}
         while(N>=1);
     return 0;
-}*/
+}
