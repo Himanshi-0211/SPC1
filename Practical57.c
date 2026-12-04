@@ -32,7 +32,7 @@ Explanation
 
 A lamp is pressed once for every student whose number divides the lamp number. Lamp 6 is pressed by students 1, 2, 3 and 6, which is 4 presses, so it ends OFF. Lamp 9 is pressed by students 1, 3 and 9, which is 3 presses, so it ends ON. Checking every lamp from 1 to 10 this way, only lamps 1, 4 and 9 are pressed an odd number of times, so 3 lamps are ON.
   */
-/*#include <stdio.h>
+#include <stdio.h>
 
 int main() {
     int n;
@@ -62,4 +62,4 @@ int main() {
 
     printf("\n%d\n", on_count);
     return 0;
-}*/
+}
