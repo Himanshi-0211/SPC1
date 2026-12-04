@@ -3,7 +3,7 @@ based on marks using if-else and else-if
 ladder. Implement a Switch-case for
 displaying grade remarks.*/
 
-/*#include <stdio.h>
+#include <stdio.h>
 
 int main()
 {
@@ -59,4 +59,4 @@ int main()
     }
 
     return 0;
-}*/
+}
