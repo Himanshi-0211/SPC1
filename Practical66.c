@@ -23,7 +23,7 @@ Sample Output
 
 Equal*/
 
-/*#include <stdio.h>
+#include <stdio.h>
 
 int main(void) {
     int a[10];
@@ -47,4 +47,4 @@ int main(void) {
     }
 
     return 0;
-}*/
+}
