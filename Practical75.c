@@ -17,7 +17,7 @@ Sample Output
 1 4 6
 */
 
-/*#include <stdio.h>
+#include <stdio.h>
 
 int main() {
     int total_days;
@@ -32,4 +32,4 @@ int main() {
     }
 
     return 0;
-}*/
+}
