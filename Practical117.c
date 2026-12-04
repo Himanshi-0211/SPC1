@@ -3,7 +3,7 @@ different data and type modifiers.
 Print sizes using sizeof() and perform
 sample arithmetic operations.*/
 
-/*#include <stdio.h>
+#include <stdio.h>
 
 int main()
 {
@@ -38,4 +38,4 @@ int main()
     printf("Modulus = %d\n", a % b);
 
     return 0;
-}*/
+}
