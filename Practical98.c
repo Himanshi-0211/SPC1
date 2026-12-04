@@ -19,7 +19,7 @@ Sample Output
 
 15*/
 
-/*#include <stdio.h>
+#include <stdio.h>
 
 int main() {
     int count;
@@ -37,4 +37,4 @@ int main() {
     }
 
     return 0;
-}*/
+}
