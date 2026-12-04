@@ -20,7 +20,7 @@ Sample Output
 
 1 2 5*/
 
-/*int delete(int a[], int T, int n) {
+int delete(int a[], int T, int n) {
     int pos = -1;
 
     for (int i = 0; i < T; i++) {
@@ -39,4 +39,4 @@ Sample Output
     }
 
     return T - 1;
-}*/
+}
