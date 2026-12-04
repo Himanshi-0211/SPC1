@@ -5,7 +5,7 @@ assignment, increment/decrement, and
 bitwise operations. Display results
 clearl .*/
 
-/*#include <stdio.h>
+#include <stdio.h>
 
 int main()
 {
@@ -60,4 +60,4 @@ int main()
     printf("a >> 1 = %d\n", a >> 1);
 
     return 0;
-}*/
+}
