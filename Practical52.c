@@ -30,7 +30,7 @@ Strong
 Explanation:
 
 1! + 4! + 5! = 1 + 24 + 120 = 145, which equals the number itself, so 145 is Strong.*/
-/*#include <stdio.h>
+#include <stdio.h>
 
 int factorial(int d) {
     int fact = 1;
@@ -67,4 +67,4 @@ int main() {
 
     return 0;
 }
-    */
+    
