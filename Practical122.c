@@ -1,7 +1,7 @@
 /*Create a program to check a number is
 Armstrong or not using for loop*/
 
-/*#include <stdio.h>
+#include <stdio.h>
 
 int main()
 {
@@ -27,4 +27,4 @@ int main()
         printf("%d is not an Armstrong number.", original);
 
     return 0;
-}*/
+}
