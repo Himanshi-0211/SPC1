@@ -24,7 +24,7 @@ Sample Output
 Explanation
 
 With all numbers up to 10, only two triplets satisfy the condition: (3, 4, 5) because 9 + 16 = 25, and (6, 8, 10) because 36 + 64 = 100. The triplet (4, 3, 5) is the same as (3, 4, 5) and is not counted again, since a must be smaller than b.*/
-/*#include <stdio.h>
+#include <stdio.h>
 
 int main()
 {
@@ -43,4 +43,4 @@ int n;
     printf("%d\n", count);
     
     return 0;
-}*/
+}
