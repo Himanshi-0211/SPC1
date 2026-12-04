@@ -20,7 +20,7 @@ Sample Output
 
 5 4 3 2 1*/
 
-/*#include <stdio.h>
+#include <stdio.h>
 
 int main()
 {
@@ -40,4 +40,4 @@ int n;
     }
     
     return 0;
-}*/
+}
