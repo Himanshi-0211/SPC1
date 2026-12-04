@@ -19,7 +19,7 @@ Sample Output
 
 3*/
 
-/*#include <stdio.h>
+#include <stdio.h>
 
 int main() {
     int n;
@@ -40,6 +40,6 @@ int main() {
     }
 
     return 0;
-}*/
+}
 
 
