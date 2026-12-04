@@ -16,7 +16,7 @@ Sample output
 *****
 */
 
-/*
+
 #include <stdio.h>
 int main()
 {
@@ -29,4 +29,4 @@ int n;
         printf("\n");
     }
     return 0;
-}*/
+}
