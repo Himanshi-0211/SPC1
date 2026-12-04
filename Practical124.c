@@ -1,4 +1,4 @@
-/*#include <stdio.h>
+#include <stdio.h>
 
 int main() {
     double num;
@@ -14,7 +14,7 @@ int main() {
     }
 
     return 0;
-}*/
+}
 
 /*#include <stdio.h>
 
