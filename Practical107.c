@@ -17,7 +17,7 @@ Sample Input:
 Sample Output:
 
 2 3 5 7*/
-/*int isPrime(int num) {
+int isPrime(int num) {
     if (num < 2) {
         return 0;
     }
@@ -44,6 +44,6 @@ void printPrimes(int a, int b) {
         printf("-1");
     }
     printf("\n");
-}*/
+}
 
 
