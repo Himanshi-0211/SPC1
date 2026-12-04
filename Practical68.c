@@ -25,7 +25,7 @@ Explanation
 From index 0 to last element, print the frequency in the sequence of element arrival. For example,
 first element is 1, so print the fr*/
 
-/*void frequency(int a[], int T) {
+void frequency(int a[], int T) {
     for (int i = 0; i < T; i++) {
         int already_counted = 0;
         for (int k = 0; k < i; k++) {
@@ -48,4 +48,4 @@ first element is 1, so print the fr*/
 
         printf("%d-%d\n", a[i], count);
     }
-}*/
+}
