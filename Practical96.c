@@ -28,7 +28,7 @@ Equal
 Not Equal
 Equal
 */
-/*#include <stdio.h>
+#include <stdio.h>
 
 int main() {
     int t;
@@ -60,4 +60,4 @@ int main() {
     }
 
     return 0;
-}*/
+}
