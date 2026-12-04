@@ -4,7 +4,7 @@ comments, experiment With main()
 function and basic syntax. Compile and
 run the program.*/
 
-/*#include <stdio.h>
+#include <stdio.h>
 
 int main()
 {
@@ -13,4 +13,4 @@ int main()
     printf("Hello, C!");
 
     return 0;
-}*/
+}
