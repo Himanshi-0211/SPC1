@@ -24,7 +24,7 @@ Sample Output
 3 4 5 1 2
 Explanation: After one left rotation: 2 3 4 5 1. After two: 3 4 5 1 2.*/
 
-/*#include <stdio.h>
+#include <stdio.h>
 
 int main()
 {
@@ -40,4 +40,4 @@ int n,k;
     }
   
     return 0;
-}*/
+}
