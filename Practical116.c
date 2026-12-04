@@ -3,7 +3,7 @@ float, char) and Constants. Assign values
 and print them. Experiment with naming
 conventions and sc OIZ*/
 
-/*#include <stdio.h>
+#include <stdio.h>
 
 #define PI 3.14   
 
@@ -25,4 +25,4 @@ int main()
     printf("Value of PI = %.2f\n", PI);
 
     return 0;
-}*/
+}
