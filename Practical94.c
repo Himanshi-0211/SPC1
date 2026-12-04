@@ -14,7 +14,7 @@ Sample Output
 
 30.00
 */
-/*#include <stdio.h>
+#include <stdio.h>
 
 int main() {
     double num1, num2;
@@ -42,4 +42,4 @@ int main() {
     }
 
     return 0;
-}*/
+}
