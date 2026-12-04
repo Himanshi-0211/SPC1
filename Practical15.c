@@ -14,7 +14,7 @@ Sample Output
 
 14.50 3.14 2.75*/
 
-/*#include <stdio.h>
+#include <stdio.h>
 
 int main()
 {
@@ -27,4 +27,4 @@ int main()
     return 0;
 }
 
- */
+ 
