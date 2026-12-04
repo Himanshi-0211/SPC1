@@ -13,7 +13,7 @@ Sample Input:
 Sample Output:
 
 3 5 7 9*/
-/*void printOdds(int a, int b) {
+void printOdds(int a, int b) {
     int first = 1;
     for (int i = a; i <= b; i++) {
         if (i % 2 != 0) {
@@ -25,4 +25,4 @@ Sample Output:
         }
     }
     printf("\n");
-}*/
+}
