@@ -20,11 +20,11 @@ Sample Output
 
 1 2 3 4 5*/
 
-/*int insert(int arr[], int size, int n, int pos)
+int insert(int arr[], int size, int n, int pos)
 {
     for (int i = size; i > pos; i--) {
         arr[i] = arr[i - 1];
     }
     arr[pos] = n;
     return size + 1;
-}*/
+}
