@@ -28,7 +28,7 @@ Sample Output
 Sequence: 1 2 3 4 5
 Final Counter: 6*/
 
-/*#include <stdio.h>
+#include <stdio.h>
 //function defintion
 void printSequence(int N){
     printf("Sequence:");
@@ -45,4 +45,4 @@ int N;
     printSequence(N);
     
     return 0;
-}*/
+}
