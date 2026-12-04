@@ -30,7 +30,7 @@ Explanation
 
 Starting from 1: 1 + 2 + 3 + 4 + 5 = 15, so this is a valid way. Starting from 2: 2 + 3 + 4 + 5 = 14 and adding 6 gives 20, which jumps past 15, so no way starts from 2. Starting from 4: 4 + 5 + 6 = 15. Starting from 7: 7 + 8 = 15. No other starting number works, so there are 3 ways. The number 15 alone is not counted because at least two integers are required.
 */
-/*#include <stdio.h>
+#include <stdio.h>
 
 int main() {
     int n;
@@ -63,4 +63,4 @@ int main() {
     printf("%d\n", count);
 
     return 0;
-}*/
+}
