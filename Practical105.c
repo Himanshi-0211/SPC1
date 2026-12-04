@@ -17,7 +17,7 @@ Sample Input
 Sample Output
 
 8*/
-/*#include <stdio.h>
+#include <stdio.h>
 
 long long power(int num, int pow) {
     if (pow < 0) {
@@ -32,4 +32,4 @@ long long power(int num, int pow) {
         result *= num;
     }
     return result;
-}*/
+}
