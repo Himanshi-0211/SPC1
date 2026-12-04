@@ -19,7 +19,7 @@ Sample Output
 g 2
 Explanation: g, r and m each appear twice; g comes first alphabetically.*/
 
-/*#include <stdio.h>
+#include <stdio.h>
 #include <string.h>
 
 int main(void) {
@@ -47,4 +47,4 @@ int main(void) {
 
     printf("%c %d\n", (char)('a' + best_idx), max_freq);
     return 0;
-}*/
+}
