@@ -23,7 +23,7 @@ Constraints
 2 ≤ N ≤ 9
   */
 
- /*
+ 
 #include <stdio.h>
 
 int main()
@@ -56,4 +56,4 @@ int n;
     
     return 0;
 }
-*/
+
