@@ -23,7 +23,7 @@ Sample Input
 Sample Output
 
 59*/
-/*#include <stdio.h>
+#include <stdio.h>
 
 int main(void) {
     int arr[10];
@@ -38,4 +38,4 @@ int main(void) {
 
     printf("%d\n", sum);
     return 0;
-}*/
+}
