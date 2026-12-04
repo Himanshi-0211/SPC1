@@ -2,7 +2,7 @@
 name, age, and marks in three subjects.
 Print the details in a formatted•way.*/
 
-/*#include <stdio.h>
+#include <stdio.h>
 
 int main()
 {
@@ -30,4 +30,4 @@ int main()
 
     return 0;
 }
-*/
+
