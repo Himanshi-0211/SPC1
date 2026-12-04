@@ -23,7 +23,7 @@ Sample Output
 
 Leap Year
 Explanation: 2024 is divisible by 4 and not divisible by 100, so it is a leap year.*/
-/*
+
 #include <stdio.h>
 
 int main()
@@ -38,4 +38,4 @@ int y;
     }
     
     return 0;
-}*/
+}
