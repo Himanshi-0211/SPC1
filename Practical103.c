@@ -17,9 +17,9 @@ Sample Input
 Sample Output
 
 64*/
-/*#include <stdio.h>
+#include <stdio.h>
 
 void cube(int n) {
     long long result = (long long)n * n * n;
     printf("%lld\n", result);
-}*/
+}
