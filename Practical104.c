@@ -24,10 +24,10 @@ Sample Output
 6
 8
 10*/
-/*#include <stdio.h>
+#include <stdio.h>
 
 void table(int n, int m) {
     for (int i = 1; i <= m; i++) {
         printf("%d\n", n * i);
     }
-}*/
+}
