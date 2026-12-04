@@ -8,11 +8,11 @@ Sample Input
 Sample Output
 
 6*/
-/*int gcd(int i, int j) {
+int gcd(int i, int j) {
     while (j != 0) {
         int rem = i % j;
         i = j;
         j = rem;
     }
     return i;
-}*/
+}
