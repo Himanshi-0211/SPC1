@@ -2,7 +2,7 @@
 number and then print the reverse of the
 number also.*/
 
-/*#include <stdio.h>
+#include <stdio.h>
 
 int main()
 {
@@ -32,4 +32,4 @@ int main()
     printf("Reverse of number = %d\n", reverse);
 
     return 0;
-}*/
+}
