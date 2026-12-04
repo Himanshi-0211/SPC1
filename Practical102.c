@@ -20,7 +20,7 @@ Sample Output
 
 20
 314.16*/
-/*#include <stdio.h>
+#include <stdio.h>
 
 double getDiameter(double radius) {
     return 2.0 * radius;
@@ -28,4 +28,4 @@ double getDiameter(double radius) {
 
 double getArea(double radius) {
     return 3.1416 * radius * radius;
-}*/
+}
