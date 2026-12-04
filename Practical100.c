@@ -12,7 +12,7 @@ Sample Output
 
 24
 */
-/*#include <stdio.h>
+#include <stdio.h>
 
 void factorial(int n) {
     unsigned long long fact = 1;
@@ -22,4 +22,4 @@ void factorial(int n) {
     }
 
     printf("%llu\n", fact);
-}*/
+}
