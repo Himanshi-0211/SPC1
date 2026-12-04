@@ -26,7 +26,7 @@ Explanation:
 
 153 has 3 digits, and 1³ + 5³ + 3³ = 1 + 125 + 27 = 153, so it is an Armstrong number. The same check gives 370, 371 and 407. No other number between 100 and 500 passes.*/
 
-/*#include <stdio.h>
+#include <stdio.h>
 #include <math.h>
 
 
@@ -84,4 +84,4 @@ int main() {
 
     return 0;
 }
-*/
+
