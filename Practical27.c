@@ -62,7 +62,7 @@ Explanation:
 5 5 5 has all sides equal: Equilateral. 5 5 8 has two equal sides: Isosceles. 3 4 5 has all sides different: Scalene. For 1 2 3, 1 + 2 is not greater than 3, so it is an Invalid Triangle.
 */
 
-/*#include <stdio.h>
+#include <stdio.h>
 
 int main()
 {
@@ -86,4 +86,4 @@ int t;
         }}
     
     return 0;
-}*/
+}
