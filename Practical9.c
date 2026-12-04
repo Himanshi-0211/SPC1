@@ -25,7 +25,7 @@ Print N rows of the odd number triangle pattern. Each row contains consecutive o
 4. Constraints
 1 ≤ N ≤ 5*/
 
-/*#include <stdio.h>
+#include <stdio.h>
 
 int main()
 {
@@ -39,4 +39,4 @@ int N;
     }
     
     return 0;
-}*/
+}
