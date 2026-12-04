@@ -32,7 +32,7 @@ Sample Output 2
 
 E*/
 
-/*#include <stdio.h>
+#include <stdio.h>
 
 int main() {
     int m;
@@ -52,4 +52,4 @@ int main() {
     }
 
     return 0;
-}*/
+}
