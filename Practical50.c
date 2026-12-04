@@ -25,7 +25,7 @@ Sample Output
 
 Explanation: 5! = 5 × 4 × 3 × 2 × 1 = 120. The function calls itself as factorial(5) → 5 × factorial(4) → … → factorial(0), which returns 1.*/
 
-/*#include <stdio.h>
+#include <stdio.h>
 //functiob definition
 long long factorial (int n){
     if(n==0||n==1){
@@ -39,4 +39,4 @@ int main(){
    long long res = factorial(n);//function calling
 printf("%lld",res);
     return 0;
-}*/
+}
