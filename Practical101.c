@@ -17,7 +17,7 @@ Sample Input
 Sample Output
 
 even*/
-/*#include <stdio.h>
+#include <stdio.h>
 
 void oddEven(int n) {
     if (n % 2 == 0) {
@@ -25,6 +25,6 @@ void oddEven(int n) {
     } else {
         printf("odd\n");
     }
-}*/
+}
 
 
