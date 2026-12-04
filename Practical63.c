@@ -26,7 +26,7 @@ Sample Output
 5
 5*/
 
-/*#include <stdio.h>
+#include <stdio.h>
 
 int main(void) {
     int arr[10];
@@ -52,4 +52,4 @@ int main(void) {
 
     printf("%d\n%d\n%d\n%d\n", pos, neg, even, odd);
     return 0;
-}*/
+}
