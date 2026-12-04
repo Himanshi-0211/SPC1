@@ -15,7 +15,7 @@ Sample Input
 Sample Output
 
 Wednesday*/
-/*#include <stdio.h>
+#include <stdio.h>
 
 int main() {
     int day;
@@ -50,4 +50,4 @@ int main() {
     }
 
     return 0;
-}*/
+}
