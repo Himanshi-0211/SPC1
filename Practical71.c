@@ -23,7 +23,7 @@ Explanation
 
 Minor diagonal elements are 3, 5 and 7. */
 
-/*
+
 int main(void) {
     int m;
     if (scanf("%d", &m) != 1 || m < 1 || m > 10) {
@@ -47,4 +47,4 @@ int main(void) {
 
     printf("%d\n", sum);
     return 0;
-}*/
+}
