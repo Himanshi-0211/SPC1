@@ -32,7 +32,7 @@ Sample Output
 10
 3
 */
-/*#include <stdio.h>
+#include <stdio.h>
 
 int main(void) {
     int a[10], b[10];
@@ -52,4 +52,4 @@ int main(void) {
     }
 
     return 0;
-}*/
+}
