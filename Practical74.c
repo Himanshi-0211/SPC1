@@ -15,7 +15,7 @@ Sample Output
 2759
 */
 
-/*#include <stdio.h>
+#include <stdio.h>
 
 int main() {
     int d1, d2, d3, d4;
@@ -26,4 +26,4 @@ int main() {
     }
 
     return 0;
-}*/
+}
