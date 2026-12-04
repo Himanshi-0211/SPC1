@@ -17,7 +17,7 @@ Sample Output
 10
 */
 
-/*#include <stdio.h>
+#include <stdio.h>
 int main()
 {
 int n;
@@ -29,4 +29,4 @@ int n;
     printf("%d\n",sum);
     
     return 0;
-}*/
+}
