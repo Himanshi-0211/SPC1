@@ -23,7 +23,7 @@ Print an N × N matrix containing integers from 1 to N² arranged in clockwise s
 Constraints
 1 ≤ N ≤ 20
   */
-/*
+
 #include <stdio.h>
 
 int main()
@@ -66,4 +66,4 @@ int n;
     }
     
     return 0;
-}*/
+}
