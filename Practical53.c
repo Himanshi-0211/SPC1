@@ -17,7 +17,7 @@ Sample Output
 
 Sorted
 */
-/*#include <stdio.h>
+#include <stdio.h>
 
 int isSorted(int arr[], int n) {
     
@@ -51,4 +51,4 @@ int main() {
 
     return 0;
 }
-   */
+   
