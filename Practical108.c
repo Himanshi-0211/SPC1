@@ -23,7 +23,7 @@ Sample Input
 Sample Output
 
 yes*/
-/*void isArmstrong(int n) {
+void isArmstrong(int n) {
     if (n == 0) {
         printf("yes\n");
         return;
@@ -53,4 +53,4 @@ yes*/
     } else {
         printf("no\n");
     }
-}*/
+}
