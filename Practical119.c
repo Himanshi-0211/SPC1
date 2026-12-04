@@ -3,7 +3,7 @@ to find the maximum Of three numbers.
 Perform type casting between int, float,
 and char types.*/
 
-/*#include <stdio.h>
+#include <stdio.h>
 
 int main()
 {
@@ -37,4 +37,4 @@ int main()
     printf("Character to Integer = %d\n", (int)ch);
 
     return 0;
-}*/
+}
