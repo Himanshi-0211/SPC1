@@ -29,7 +29,7 @@ Sample Output
 5 2 1 7 5 9 15 11 3
 5*/
 
-/*#include <stdio.h>
+#include <stdio.h>
 
 int main(void) {
     int t;
@@ -65,4 +65,4 @@ int main(void) {
     }
 
     return 0;
-}*/
+}
