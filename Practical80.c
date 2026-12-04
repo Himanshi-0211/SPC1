@@ -18,7 +18,7 @@ Sample Input 2
 Sample Output 2
 
 70 */
-/*#include <stdio.h>
+#include <stdio.h>
 
 int main() {
     int a, b;
@@ -32,4 +32,4 @@ int main() {
     }
 
     return 0;
-}*/
+}
