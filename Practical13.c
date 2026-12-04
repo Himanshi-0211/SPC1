@@ -15,7 +15,7 @@ Sample Output
 10 20 30
 */
 
-/*#include <stdio.h>
+#include <stdio.h>
 
 int main()
 {
@@ -24,4 +24,4 @@ int main()
     printf("%d %d %d", d, f, h);
 
     return 0;
-}*/
+}
