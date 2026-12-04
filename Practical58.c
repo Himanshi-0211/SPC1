@@ -84,7 +84,7 @@ Failed: 4
 Ignored: 1
 Account: LOCKED*/
 
-/*#include <stdio.h>
+#include <stdio.h>
 
 int main() {
     long long balance;
@@ -137,4 +137,4 @@ int main() {
     printf("Account: %s\n", locked ? "LOCKED" : "UNLOCKED");
 
     return 0;
-}*/
+}
