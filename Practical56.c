@@ -31,7 +31,7 @@ Take 20: 2² + 0² = 4. It has reached 4, so it will never reach 1 and 20 is not
 
 Checking every number from 10 to 30 in the same way, only 10, 13, 19, 23 and 28 reach 1.
   */
-/*#include <stdio.h>
+#include <stdio.h>
 int is_happy(int n) {
     while (n != 1 && n != 4) {
         int sum = 0;
@@ -68,4 +68,4 @@ int main(void) {
     printf("\n");
 
     return 0;
-}*/
+}
