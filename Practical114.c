@@ -4,7 +4,7 @@ create constants and include stdio.h.
 Demonstrate the effect Of comments in
 your code*/
 
-/*#include <stdio.h>  
+#include <stdio.h>  
 
 #define PI 3.14    
 #define RADIUS 5   
@@ -19,4 +19,4 @@ int main()
     printf("Area of Circle = %.2f", area);
 
     return 0;
-}*/
+}
